@@ -1,1 +1,3 @@
 Let learn Git from basic to advance.
+git merge,
+
