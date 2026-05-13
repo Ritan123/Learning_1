@@ -1,3 +1,4 @@
 feature add section file
 git add,
 git cherry-pick,
+git merge
